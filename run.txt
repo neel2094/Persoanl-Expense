@@ -1,0 +1,3 @@
+cd D:\GenAI_Assignment\expense-tracker
+& D:/GenAI_Assignment/expense-tracker/venv/Scripts/Activate.ps1
+uvicorn main:app --reload
